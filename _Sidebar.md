@@ -4,7 +4,7 @@
 ***
 ### Project Tech
 
-[Samen werken op GitHub](https://github.com/rarooij98/bt_team4/wiki/Backend-topics)
+[Samen werken op GitHub](https://github.com/rarooij98/bt_team4/wiki/Samenwerken-op-GitHub)
 ***
 ### Back End
 
