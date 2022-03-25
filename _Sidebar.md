@@ -15,5 +15,5 @@
 
 ***
 ### Front End
-
+[Performance](https://github.com/rarooij98/bt_team4/wiki/Performance)
 [Topic 1](https://github.com/rarooij98/bt_team4/wiki/Backend-topics)
