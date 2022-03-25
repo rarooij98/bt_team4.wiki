@@ -33,6 +33,7 @@ Elk onderdeel van je code waarin logica voorkomt kan in principe getest worden. 
 - Wordt de error regel weergeven wanneer er geen matches gevonden kunnen worden?
 - Wordt voor elke school die voldoet aan de filters een lijstje met info aangemaakt op de resultaten pagina?
 - Wordt de sessie correct gestart/beëindigd?
+- Wordt de gebruiker correct geregistreerd en ingelogd?
 - Wordt de gebruiker doorverwezen naar de juiste pagina met de redirect?
 
 ### Bronnen:
