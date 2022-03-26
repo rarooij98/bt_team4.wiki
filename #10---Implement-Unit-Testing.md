@@ -18,7 +18,7 @@ Om iets te kunnen testen moet je de voorwaarden voor passing en failing benoemen
 - `it('should return 2', () => {assert.equal(1 + 1, 2)})` returns passing, want 1+1 = 2.
 - `it('should return 2', () => {assert.equal(1 + 6, 2)})` returns failing, want 1+6 != 2.
 
-Het keyword `describe` kan gebruikt worden om een groep van regels te maken, bijvoorbeeld: `describe('Simple Test', () => { }`
+Het keyword `describe` kan gebruikt worden om een groep van regels te maken, bijvoorbeeld: `describe('Simple Test', () => { }` Hierdoor is het resultaat van de test ook duidelijk leesbaar in je terminal.
 
 Het keyword `it` kan gebruikt worden om een enkele regel te maken, bijvoorbeeld: `it.. should return x`. 
 
