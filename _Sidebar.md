@@ -12,6 +12,7 @@
 
 - [#6 Password hashing to secure](https://github.com/rarooij98/bt_team4/wiki/%236-Password-hashing-to-secure-your-matching-application)
 - [#10 Unit Testing](https://github.com/rarooij98/bt_team4/wiki/%2310---Implement-Unit-Testing)<br>
+<br>
 [Inloggen registreren ](https://github.com/rarooij98/bt_team4/wiki/Inloggen-registreren)
 ***
 ### Front End
