@@ -4,7 +4,7 @@ Wat voor dingen kunnen we doen om de performance van de app te verbeteren?
 - Gzip
 - Caching
 - Clustering
-- 
+- lean() functie van mongoose gebruiken (https://kb.objectrocket.com/mongo-db/how-to-use-mongoose-lean-926)
 
 Sources:
 
