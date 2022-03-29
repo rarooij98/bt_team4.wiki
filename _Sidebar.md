@@ -1,19 +1,19 @@
 ### Concept
 
-[Inleiding & Concept](https://github.com/rarooij98/bt_team4/wiki/Welkom-op-onze-team-pagina!)
+- [Inleiding & Concept](https://github.com/rarooij98/bt_team4/wiki/Welkom-op-onze-team-pagina!)
 ***
 ### Project Tech
 
-[Samen werken op GitHub](https://github.com/rarooij98/bt_team4/wiki/Samenwerken-op-GitHub)
+- [Samen werken op GitHub](https://github.com/rarooij98/bt_team4/wiki/Samenwerken-op-GitHub)
 ***
 ### Back End
 
-[Inloggen registreren ](https://github.com/rarooij98/bt_team4/wiki/Inloggen-registreren)<br>
-[Backend Onderzoek Topics](https://github.com/rarooij98/bt_team4/wiki/Backend-topics)
-- [#6 Password hashing to secure](https://github.com/rarooij98/bt_team4/wiki/%236-Password-hashing-to-secure-your-matching-application)
-- [#10 Unit Testing](https://github.com/rarooij98/bt_team4/wiki/%2310---Implement-Unit-Testing)
+- [Inloggen registreren ](https://github.com/rarooij98/bt_team4/wiki/Inloggen-registreren)<br>
+- [Backend Onderzoek Topics](https://github.com/rarooij98/bt_team4/wiki/Backend-topics)<br>
+[#6 Password hashing to secure](https://github.com/rarooij98/bt_team4/wiki/%236-Password-hashing-to-secure-your-matching-application)<br>
+[#10 Unit Testing](https://github.com/rarooij98/bt_team4/wiki/%2310---Implement-Unit-Testing)<br>
 ***
 ### Front End
-[Performance](https://github.com/rarooij98/bt_team4/wiki/Performance)
+- [Performance](https://github.com/rarooij98/bt_team4/wiki/Performance)
 
-[Topic 1](https://github.com/rarooij98/bt_team4/wiki/Backend-topics)
+- [Topic 1](https://github.com/rarooij98/bt_team4/wiki/Backend-topics)
