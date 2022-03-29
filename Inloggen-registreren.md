@@ -6,4 +6,4 @@ Als aparte onderwerpen hebben wij bedacht:
 * Het uitloggen d.m.v. sessions - Sjoerd
 * Het wijzigen van het de inloggegevens - Sanne 
 * Node mailer - Saskia
-*
+* Wachtwoord vergeten - Dennis
