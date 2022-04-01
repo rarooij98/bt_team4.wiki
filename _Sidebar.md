@@ -15,5 +15,6 @@
 ***
 ### Front End
 - [Performance](https://github.com/rarooij98/bt_team4/wiki/Performance)
+- [CSS: Components en Bundlers](https://github.com/rarooij98/bt_team4/wiki/CSS:-Components-en-Bundlers)
 
 - [Topic 1](https://github.com/rarooij98/bt_team4/wiki/Backend-topics)
