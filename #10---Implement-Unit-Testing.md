@@ -1,4 +1,4 @@
-Voor mijn topic heb ik research gedaan naar Unit Testing. Met Unit Testing kan je onderdelen van je applicatie los van elkaar testen. Het heet Unit Testing omdat je hiermee kan gaan kijken naar de kleinste onderdelen - “units” - van je code. Dit maakt het makkelijker om bugs te vinden.
+Voor mijn topic heb ik research gedaan naar Unit Testing. Met Unit Testing kan je onderdelen van je applicatie los van elkaar testen. Het heet Unit Testing omdat je hiermee kan gaan kijken naar de kleinste onderdelen - “units” - van je code. Dit maakt het makkelijker om bugs te vinden. Het bespaart je ook veel tijd en werk, omdat je niet handmatig elke functie in de browser hoeft uit te proberen. 
  
 ### Welk testing framework kunnen we gebruiken?
 
