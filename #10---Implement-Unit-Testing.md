@@ -1,4 +1,4 @@
-Met Unit Testing kan je onderdelen van je applicatie los van elkaar testen. Het heet Unit Testing omdat je hiermee kan gaan kijken naar de kleinste onderdelen - “units” - van je code. Dit maakt het makkelijker om bugs te vinden.
+Voor mijn topic heb ik research gedaan naar Unit Testing. Met Unit Testing kan je onderdelen van je applicatie los van elkaar testen. Het heet Unit Testing omdat je hiermee kan gaan kijken naar de kleinste onderdelen - “units” - van je code. Dit maakt het makkelijker om bugs te vinden.
  
 ### Welk testing framework kunnen we gebruiken?
 
@@ -11,7 +11,7 @@ Er zijn verschillende testing frameworks waarmee je een node.js app kan testen v
 
 ### Hoe gebruik je een testing framework?
 
-Voor dit project zullen we Mocha gebruiken. Om Mocha te gebruiken moet je een nieuw bestand aanmaken in je database, bijvoorbeeld met de naam ‘test.js’. Hierin moet je verwijzen naar het document dat je wil gaan testen met require: `const login = require('../login')`. 
+Voor dit project zullen we Mocha met Chai gebruiken. Om Mocha te gebruiken moet je een nieuw bestand aanmaken in je database, bijvoorbeeld met de naam ‘test.js’. Hierin moet je verwijzen naar het document dat je wil gaan testen met require: `const login = require('../login')`. 
 
 Om iets te kunnen testen moet je de voorwaarden voor passing en failing benoemen. Hiervoor heb je assert nodig: `const assert = require('assert');`, assert bepaalt wanneer je code een succes of fail is. Bijvoorbeeld:
 
@@ -33,8 +33,7 @@ Elk onderdeel van je code waarin logica voorkomt kan in principe getest worden. 
 - Wordt de error regel weergeven wanneer er geen matches gevonden kunnen worden?
 - Wordt voor elke school die voldoet aan de filters een lijstje met info aangemaakt op de resultaten pagina?
 - Wordt de sessie correct gestart/beëindigd?
-- Wordt de gebruiker correct geregistreerd en ingelogd?
-- Wordt de gebruiker doorverwezen naar de juiste pagina met de redirect?
+- Wordt de gebruiker correct geregistreerd en/of ingelogd?
 
 ### Bronnen:
 
