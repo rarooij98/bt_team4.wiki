@@ -28,9 +28,14 @@ Ten slotte voeg je mocha toe aan je package.json test script: `"scripts": {”te
 
 ### Hoe kunnen we testen toepassen op ons project?
 
-Elk onderdeel van je code waarin logica voorkomt kan in principe getest worden. Voor dit project hebben we een test geschreven voor deze twee onderdelen:
-- Worden de keuzes die de gebruiker in het formulier invult correct opgeslagen in de database? We testen hier of de POST request werkt. Ook testen we of alle benodigde velden worden opgeslagen (locatie, niveau en onderwerp veld).
-- Worden de matches opgehaald uit de database en gerenderd op de resultaten pagina? We testen hier dus een GET request.
+Elk onderdeel van je code waarin logica voorkomt kan in principe getest worden. Voor dit project hebben we getest:
+- Worden de keuzes die de gebruiker in het formulier invult correct opgeslagen in de database? We testen hier of de POST request werkt. Ook testen we of alle benodigde velden worden opgeslagen (locatie, niveau en onderwerp veld). De test is failing in het geval dat de POST request niet gedaan kan worden of wanneer er een veld mist.
+
+Op deze manier testen we dat: ...
+![](images/postroute.png)
+
+Op dit moment is de test passing. In de database zie je inderdaad dat er een document wordt gepost: ...
+![](images/testdoc.png)
 
 Om dit soort requests naar de database te kunnen testen hadden ook de dependency `chai-http` nodig, waarmee je http apps kan testen. `chai-http` biedt een interface voor live integratietests met `supertest`. Een integratietest is net iets anders dan een unit test, een integratietest test namelijk niet alleen een op zichzelf staande functie maar een functie die afhankelijk is van een andere functie of connectie. Maar aangezien ons project voornamelijk uit functies bestaat die geschikt zijn voor integratietests hebben we zo'n soort test geschreven. Na het schrijven van deze tests hoeven we bijvoorbeeld niet meer na elke POST request de MongoDB database te checken of het is gelukt. 
 
