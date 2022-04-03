@@ -32,18 +32,18 @@ Elk onderdeel van je code waarin logica voorkomt kan in principe getest worden. 
 - Worden de keuzes die de gebruiker in het formulier invult correct opgeslagen in de database? We testen hier of de POST request werkt. Ook testen we of alle benodigde velden worden opgeslagen (locatie, niveau en onderwerp veld). De test is failing in het geval dat de POST request niet gedaan kan worden of wanneer er een veld mist.
 
 Op deze manier testen we dat: ...
-![](images/postroute.png)
+![](images/postroute.PNG)
 
 Op dit moment is de test passing. In de database zie je inderdaad dat er een document wordt gepost: ...
-![](images/testdoc.png)
+![](images/testdoc.PNG)
 
 - Op dezelfde manier kunnen we ook de GET routes testen, in dit geval hebben we de GET route voor het login formulier getest:
 
 Op deze manier testen we dat: ...
-![](images/getroute.png)
+![](images/getroute.PNG)
 
 Zo zie je in de terminal dat de test is geslaagd, de login pagina kan worden opgehaald: ...
-![](images/loginpass.png)
+![](images/loginpass.PNG)
 
 Om dit soort requests naar de database te kunnen testen hadden ook de dependency `chai-http` nodig, waarmee je http apps kan testen. `chai-http` biedt een interface voor live integratietests met `supertest`. Een integratietest is net iets anders dan een unit test, een integratietest test namelijk niet alleen een op zichzelf staande functie maar een functie die afhankelijk is van een andere functie of connectie. Maar aangezien ons project voornamelijk uit functies bestaat die geschikt zijn voor integratietests hebben we zo'n soort test geschreven. Na het schrijven van deze tests hoeven we bijvoorbeeld niet meer na elke POST request de MongoDB database te checken of het is gelukt. 
 
