@@ -20,7 +20,7 @@ Om iets te kunnen testen moet je de voorwaarden voor passing en failing benoemen
 
 Met de assertion library van Chai kun je in plaats van `assert` ook `expect` of `should` gebruiken als je assertion style, samen met language chains om je code leesbaarder te maken zoals `a`, `be`, en `not`. Dat kan er bijvoorbeeld zo uitzien: `expect(1 + 1).to.not.equal(3)`.  
 
-Het keyword `describe` kan gebruikt worden om een groep van regels te maken, bijvoorbeeld: `describe('Simple Test', () => { }` Hierdoor is het resultaat van de test ook duidelijk leesbaar in je terminal.
+Het keyword `describe` kan gebruikt worden om een groep van regels te maken, bijvoorbeeld: `describe('Simple Test', () => { }` Hierdoor is het resultaat van de test ook duidelijk leesbaar in je terminal en kan je tests in groepen opdelen.
 
 Het keyword `it` kan gebruikt worden om een enkele regel te maken, bijvoorbeeld: `it.. should return x`. 
 
