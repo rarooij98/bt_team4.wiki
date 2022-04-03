@@ -37,6 +37,14 @@ Op deze manier testen we dat: ...
 Op dit moment is de test passing. In de database zie je inderdaad dat er een document wordt gepost: ...
 ![](images/testdoc.png)
 
+- Op dezelfde manier kunnen we ook de GET routes testen, in dit geval hebben we de GET route voor het login formulier getest:
+
+Op deze manier testen we dat: ...
+![](images/getroute.png)
+
+Zo zie je in de terminal dat de test is geslaagd, de login pagina kan worden opgehaald: ...
+![](images/loginpass.png)
+
 Om dit soort requests naar de database te kunnen testen hadden ook de dependency `chai-http` nodig, waarmee je http apps kan testen. `chai-http` biedt een interface voor live integratietests met `supertest`. Een integratietest is net iets anders dan een unit test, een integratietest test namelijk niet alleen een op zichzelf staande functie maar een functie die afhankelijk is van een andere functie of connectie. Maar aangezien ons project voornamelijk uit functies bestaat die geschikt zijn voor integratietests hebben we zo'n soort test geschreven. Na het schrijven van deze tests hoeven we bijvoorbeeld niet meer na elke POST request de MongoDB database te checken of het is gelukt. 
 
 ### Bronnen:
