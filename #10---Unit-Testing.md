@@ -11,29 +11,28 @@ Er zijn verschillende testing frameworks waarmee je een node.js app kan testen v
 
 ### Hoe gebruik je een testing framework?
 
-Voor dit project zullen we Mocha met Chai gebruiken. Om Mocha te gebruiken moet je een nieuw bestand aanmaken in je database, bijvoorbeeld met de naam ‘test.js’. Hierin moet je verwijzen naar het document dat je wil gaan testen met require: `const login = require('../login')`. 
+Voor dit project zullen we Mocha gebruiken met de assertion library Chai. Om Mocha te gebruiken moet je een nieuw bestand aanmaken in je database, bijvoorbeeld met de naam ‘test.js’. Hierin moet je verwijzen naar het document dat je wil gaan testen met require: `const login = require('../login')`. 
 
 Om iets te kunnen testen moet je de voorwaarden voor passing en failing benoemen. Hiervoor heb je assert nodig: `const assert = require('assert');`, assert bepaalt wanneer je code een succes of fail is. Bijvoorbeeld:
 
 - `it('should return 2', () => {assert.equal(1 + 1, 2)})` returns passing, want 1+1 = 2.
 - `it('should return 2', () => {assert.equal(1 + 6, 2)})` returns failing, want 1+6 != 2.
 
+Met de assertion library van Chai kun je in plaats van `assert` ook `expect` of `should` gebruiken als je assertion style, samen met language chains om je code leesbaarder te maken zoals `a`, `be`, en `not`. Dat kan er bijvoorbeeld zo uitzien: `expect(1 + 1).to.not.equal(3)`.  
+
 Het keyword `describe` kan gebruikt worden om een groep van regels te maken, bijvoorbeeld: `describe('Simple Test', () => { }` Hierdoor is het resultaat van de test ook duidelijk leesbaar in je terminal.
 
 Het keyword `it` kan gebruikt worden om een enkele regel te maken, bijvoorbeeld: `it.. should return x`. 
 
-Dan voeg je mocha toe aan je package.json test script: `"scripts": {”test”:”mocha”}` Nu kun je de test aanroepen met `npm run test`. Of als je alleen een specifiek bestand wil testen voer je ook de pad naar dat test bestand in, bijvoorbeeld: `npm run test test/login.test.js`.
+Ten slotte voeg je mocha toe aan je package.json test script: `"scripts": {”test”:”mocha”}` Nu kun je de test aanroepen met `npm run test`. Of als je alleen een specifiek bestand wil testen voer je ook de pad naar dat test bestand in, bijvoorbeeld: `npm run test test/login.test.js`.
 
-Daarnaast kan je ook Chai gebruiken om een test te schrijven in zinnen die wat makkelijker te lezen zijn, bijvoorbeeld: `expect(1 + 1).to.equal(2)`. 
+### Hoe kunnen we testen toepassen op ons project?
 
-### Hoe kunnen we Unit Testing toepassen op ons project?
+Elk onderdeel van je code waarin logica voorkomt kan in principe getest worden. Voor dit project hebben we een test geschreven voor deze twee onderdelen:
+- Worden de keuzes die de gebruiker in het formulier invult correct opgeslagen in de database? We testen hier of de POST request werkt. Ook testen we of alle benodigde velden worden opgeslagen (locatie, niveau en onderwerp veld).
+- Worden de matches opgehaald uit de database en gerenderd op de resultaten pagina? We testen hier dus een GET request.
 
-Elk onderdeel van je code waarin logica voorkomt kan in principe getest worden. Wij kunnen bijvoorbeeld testen schrijven voor deze onderdelen:
-
-- Wordt de error regel weergeven wanneer er geen matches gevonden kunnen worden?
-- Wordt voor elke school die voldoet aan de filters een lijstje met info aangemaakt op de resultaten pagina?
-- Wordt de sessie correct gestart/beëindigd?
-- Wordt de gebruiker correct geregistreerd en/of ingelogd?
+Om dit soort requests naar de database te kunnen testen hadden ook de dependency `chai-http` nodig, waarmee je http apps kan testen. `chai-http` biedt een interface voor live integratietests met `supertest`. Een integratietest is net iets anders dan een unit test, een integratietest test namelijk niet alleen een op zichzelf staande functie maar een functie die afhankelijk is van een andere functie of connectie. Maar aangezien ons project voornamelijk uit functies bestaat die geschikt zijn voor integratietests hebben we zo'n soort test geschreven. Na het schrijven van deze tests hoeven we bijvoorbeeld niet meer na elke POST request de MongoDB database te checken of het is gelukt. 
 
 ### Bronnen:
 
@@ -42,4 +41,5 @@ Elk onderdeel van je code waarin logica voorkomt kan in principe getest worden. 
 - Kithome, J. (2021, 12 februari). Comparing Node.js unit testing frameworks. *LogRocket*. Geraadpleegd op 22 maart 2022, van [https://blog.logrocket.com/the-best-unit-testing-frameworks-for-node-js/](https://blog.logrocket.com/the-best-unit-testing-frameworks-for-node-js/).
 - Serverless Guru (2019, 21 oktober). How to Unit Test with NodeJS? *Medium.* Geraadpleegd op 22 maart 2022, van [https://medium.com/serverlessguru/how-to-unit-test-with-nodejs-76967019ba56](https://medium.com/serverlessguru/how-to-unit-test-with-nodejs-76967019ba56).
 - Testim (2021, 20 augustus). Node.js Unit Testing: Get Started Quickly With Examples. *Testim*. Geraadpleegd op 23 maart 2022, van [https://www.testim.io/blog/node-js-unit-testing-get-started-quickly-with-examples/#:~:text=Node.-,js Unit Testing%3A Get Started Quickly With Examples,of code in your application](https://www.testim.io/blog/node-js-unit-testing-get-started-quickly-with-examples/#:~:text=Node.-,js%20Unit%20Testing%3A%20Get%20Started%20Quickly%20With%20Examples,of%20code%20in%20your%20application).
+- https://www.codementor.io/@olatundegaruba/integration-testing-supertest-mocha-chai-6zbh6sefz
 - https://www.youtube.com/watch?v=r9HdJ8P6GQI
