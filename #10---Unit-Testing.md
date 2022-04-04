@@ -11,7 +11,7 @@ Er zijn verschillende testing frameworks waarmee je een node.js app kan testen v
 
 ### Hoe gebruik je een testing framework?
 
-Voor dit project zullen we Mocha gebruiken, omdat het flexibel is om te combineren met allerlei assertion libraries en omdat we de documentatie en tutorials daarvoor heel duidelijk vinden. Om Mocha te gebruiken moet je een nieuw bestand aanmaken in je database, bijvoorbeeld met de naam ‘test.js’. Hierin moet je verwijzen naar het document dat je wil gaan testen met require: `const login = require('../login')`. 
+Voor dit project zullen we Mocha gebruiken, omdat het flexibel is om te combineren met allerlei assertion libraries, het is ook gemakkelijk om hier async functies mee te testen, en omdat we de documentatie en tutorials daarvoor heel duidelijk vinden. Om Mocha te gebruiken moet je een nieuw bestand aanmaken in je database, bijvoorbeeld met de naam ‘test.js’. Hierin moet je verwijzen naar het document dat je wil gaan testen met require: `const login = require('../login')`. 
 
 Om iets te kunnen testen moet je de voorwaarden voor passing en failing benoemen. Hiervoor heb je assert nodig: `const assert = require('assert');`, assert bepaalt wanneer je code een succes of fail is. Bijvoorbeeld:
 
