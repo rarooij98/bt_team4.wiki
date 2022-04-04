@@ -9,12 +9,11 @@ Wanneer uitzonderingen niet correct afgehandeld worden zal de app crashen en off
 **G-zip compression.** <br>
 Dit maakt je response body kleiner waardoor de web app sneller zal zijn. Om dit te gebruiken heb je de compression middleware nodig: `const compression = require('compression')`.
 
-**Caching**
+**Caching**. <br>
 Een cache is een manier van tijdelijke opslag. Hierdoor kan je gegevens sneller ophalen dan wanneer je het telkens iets uit de hoofdbron moet ophalen, bijvoorbeeld uit een database. Dit wordt meestal gebruikt voor veelgebruikte gegevens, want deze kunnen dan steeds hergebruikt worden in plaats van dat er telkens iets opgehaald moet worden. 
 
-**Lazy loading**
-
-**Clustering**
+**Lazy loading**. <br>
+Wanneer iemand een applicatie gebruikt is niet alle informatie meteen nodig. Een afbeelding onderaan de pagina hoeft bijvoorbeeld pas geladen te worden wanneer de gebruiker naar beneden scrolt. Lazy loading zorgt ervoor dat alleen de informatie wordt geladen die de gebruiker op dat moment nodig heeft, en dit verbetert de performance. Dit is toepasbaar op code maar je zou lazy loading ook kunnen toepassen op modules, dan worden alleen de modules geladen die op dat moment nodig zijn.
 
 ### Bronnen:
 - https://expressjs.com/en/advanced/best-practice-performance.html
@@ -22,3 +21,5 @@ Een cache is een manier van tijdelijke opslag. Hierdoor kan je gegevens sneller 
 - https://kb.objectrocket.com/mongo-db/how-to-use-mongoose-lean-926
 - https://mongoosejs.com/docs/tutorials/lean.html
 - https://stackoverflow.com/questions/3915820/gzip-or-not-gzip
+- https://webpack.js.org/guides/lazy-loading/
+- https://docs.nestjs.com/fundamentals/lazy-loading-modules
