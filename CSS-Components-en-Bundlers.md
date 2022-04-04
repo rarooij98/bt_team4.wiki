@@ -29,4 +29,4 @@ Ons team heeft hier geen gebruik van gemaakt, want we hebben veel css hergebruik
 
 ### Bronnen:
 - H. Karakaya (2021, 9 september). How to configure CSS Modules for webpack. *LogRocket*. Geraadpleegd op 25 maart, van [https://blog.logrocket.com/how-to-configure-css-modules-webpack/](https://blog.logrocket.com/how-to-configure-css-modules-webpack/).
-- https://www.youtube.com/watch?v=ZawAwPYrxGA
+- Sampaio, T. (2021). Styling React Components with CSS Modules. Geraadpleegd op 2 april, van [https://www.youtube.com/watch?v=ZawAwPYrxGA](https://www.youtube.com/watch?v=ZawAwPYrxGA).
