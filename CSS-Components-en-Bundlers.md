@@ -8,13 +8,21 @@ Wanneer je samenwerkt in een team waarbij elk teamlid een eigen css bestand heef
 
 Een bundler, zoals webpack, zorgt uiteindelijk voor het samenvoegen van alle modules tot 1 css bestand. Het zorgt ervoor dat we css kunnen importen in een javascript bestand met `import styles from './style.css';`. Er wordt een unieke 'class name' gegenereerd in de DOM voor elke component, waardoor de scope van de css wordt gelimiteerd tot die component. Bijvoorbeeld zo: `<div class="_dXGhaRn5sCToFGGGDCh">`.
 
-Wanneer je op een pagina bijvoorbeeld twee componenten hebt, Header en Content, kun je deze apart van elkaar stylen. Je kan dan aparte css bestanden aanmaken voor Header en Content en deze vervolgens importeren in index.js:
+Wanneer je op een pagina bijvoorbeeld twee componenten hebt, Header en Content, kun je deze apart van elkaar stylen. Je kan dan aparte css bestanden aanmaken voor Header en Content: 
 
-`import Header from './components/Header';`
+`Header.module.css`
 
-`import Content from './components/Content';`
+`Content.module.css`
 
-Normaal gesproken zouden allebei de CSS bestanden toegepast worden, de styling voor de header zou dus ook toegepast worden op de content. Maar dit kunnen we oplossen door 
+Deze kun je vervolgens importeren in index.js:
+
+`import {HeaderCSS} from './components/Header';`
+
+`import {ContentCSS} from './components/Content';`
+
+Normaal gesproken zouden allebei de CSS bestanden toegepast worden, de styling voor de header zou dus ook toegepast worden op de content. Maar wanneer we op een element de geïmporteerde CSS module aanroepen, wordt deze toegepast, bijvoorbeeld zo:
+
+`<div className={HeaderCSS} > <a href="./login"> Login </a> </div>`
 
 Om een style te schrijven die toegepast wordt op alle components kun je dit aanroepen met `:global`, bijvoorbeeld zo: `:global body {margin: 0; padding: 0;}`.
 
