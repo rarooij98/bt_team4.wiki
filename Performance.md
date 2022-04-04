@@ -3,7 +3,7 @@
 **Lean().** <br>
 We kunnen de lean() functie van mongoose gebruiken om de queries te versnellen. Deze methode returnt namelijk geen mongoose documenten (bijvoorbeeld find()) maar alleen vanilla JavaScript objecten, waardoor er minder execution time nodig is. Wij gebruiken de lean() al in sommige functies, bijvoorbeeld hier bij het filteren van de match resultaten: `const filtered = await scholen.find(query, null, options).lean();`
 
-**Try catch en promises.**
+**Try catch en promises.** <br>
 Wanneer uitzonderingen niet correct afgehandeld worden zal de app crashen en offline gaan. Daarom moet je altijd rekening houden met uitzonderingen, bijvoorbeeld door try-catch te gebruiken. In ons project hebben we dat ook gedaan, bijvoorbeeld bij het inloggen: `try { //code voor het inloggen} catch (error) {throw new Error(error)}`.
 
 **G-zip compression.** <br>
