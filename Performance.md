@@ -7,7 +7,7 @@ We kunnen de lean() functie van mongoose gebruiken om de queries te versnellen. 
 Wanneer uitzonderingen niet correct afgehandeld worden zal de app crashen en offline gaan. Daarom moet je altijd rekening houden met uitzonderingen, bijvoorbeeld door try-catch te gebruiken. In ons project hebben we dat ook gedaan, bijvoorbeeld bij het inloggen: `try { //code voor het inloggen} catch (error) {throw new Error(error)}`.
 
 **G-zip compression.** <br>
-Dit maakt je response body kleiner waardoor de web app sneller zal zijn. Om dit te gebruiken heb je de compression middleware nodig: `const compression = require('compression')`.
+Dit maakt je response body kleiner waardoor de web app sneller zal zijn. Want het verkort de tijd die de gebruiker nodig heeft om de gegenereerde pagina te downloaden. Om dit te gebruiken heb je de compression middleware nodig: `const compression = require('compression')`.
 
 **Caching**. <br>
 Een cache is een manier van tijdelijke opslag. Hierdoor kan je gegevens sneller ophalen dan wanneer je het telkens iets uit de hoofdbron moet ophalen, bijvoorbeeld uit een database. Dit wordt meestal gebruikt voor veelgebruikte gegevens, want deze kunnen dan steeds hergebruikt worden in plaats van dat er telkens iets opgehaald moet worden. 
