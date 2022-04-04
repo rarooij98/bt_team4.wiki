@@ -12,6 +12,7 @@
 - [Backend Onderzoek Topics](https://github.com/rarooij98/bt_team4/wiki/Backend-topics)<br>
 [#6 Password hashing to secure](https://github.com/rarooij98/bt_team4/wiki/%236-Password-hashing-to-secure-your-matching-application)<br>
 [#10 Unit Testing](https://github.com/rarooij98/bt_team4/wiki/%2310---Unit-Testing)<br>
+[#12 Implement user authentication with passport.js](https://github.com/rarooij98/bt_team4/wiki/%2312-Implement-user-authentication-with-passport.js)
 ***
 ### Front End
 - [Performance](https://github.com/rarooij98/bt_team4/wiki/Performance)
