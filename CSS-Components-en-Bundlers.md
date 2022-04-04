@@ -25,7 +25,7 @@ Normaal gesproken zouden allebei de CSS bestanden toegepast worden, de styling v
 Om een style te schrijven die toegepast wordt op alle components kun je dit aanroepen met `:global`, bijvoorbeeld zo: `:global body {margin: 0; padding: 0;}`.
 
 ### Hoe hebben we dit toegepast op ons project?
-Ons team heeft hier geen gebruik van gemaakt, want we hebben veel css hergebruikt tussen verschillende pagina's en features, en onze css is hierdoor ook nooit zo uitgebreid geworden om voor veel problemen te zorgen. 
+Ons team heeft hier geen gebruik van gemaakt, want we hebben veel css hergebruikt tussen verschillende pagina's en features, en onze css is hierdoor ook nooit zo uitgebreid geworden om voor veel problemen te zorgen. We hebben bijvoorbeeld overal dezelfde styling van buttons en forms toegepast.
 
 ### Bronnen:
 - H. Karakaya (2021, 9 september). How to configure CSS Modules for webpack. *LogRocket*. Geraadpleegd op 25 maart, van [https://blog.logrocket.com/how-to-configure-css-modules-webpack/](https://blog.logrocket.com/how-to-configure-css-modules-webpack/).
