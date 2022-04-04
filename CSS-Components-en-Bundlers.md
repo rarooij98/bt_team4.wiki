@@ -2,11 +2,9 @@
 
 Wanneer een project groter wordt, wordt het steeds moeilijker om in één css bestand te werken. Je loopt het risico dat er conflicten ontstaan in de styling. Je moet dan veel classes en id's gaan gebruiken om verschillende delen van de applicatie te benoemen, dit kan al snel overzichtelijk worden, vooral als je samenwerkt in een team. 
 
-Een goede manier om dit op te lossen is het gebruiken van css components. Dit houdt in dat je de applicatie opdeelt in onderdelen (de components) en voor elk onderdeel kun je aparte css schrijven. 
+Een goede manier om dit op te lossen is het gebruiken van css components. Dit houdt in dat je de applicatie opdeelt in onderdelen (de components) en voor elk onderdeel kun je aparte css schrijven. Wanneer je samenwerkt in een team waarbij elk teamlid een eigen css bestand heeft voor zijn feature, kun je deze bestanden aanroepen en laten combineren. Een bundler, zoals webpack, zorgt uiteindelijk voor het samenvoegen van alle modules tot één css bestand. Er wordt een unieke 'class name' gegenereerd in de DOM voor elke component, waardoor de scope van de css wordt gelimiteerd tot die component. Bijvoorbeeld zo: `<div class="_dXGhaRn5sCToFGGGDCh">`.
 
-Wanneer je samenwerkt in een team waarbij elk teamlid een eigen css bestand heeft voor zijn feature, kun je deze bestanden aanroepen en laten combineren door components en bundlers te gebruiken.
-
-Een bundler, zoals webpack, zorgt uiteindelijk voor het samenvoegen van alle modules tot 1 css bestand. Het zorgt ervoor dat we css kunnen importen in een javascript bestand met `import styles from './style.css';`. Er wordt een unieke 'class name' gegenereerd in de DOM voor elke component, waardoor de scope van de css wordt gelimiteerd tot die component. Bijvoorbeeld zo: `<div class="_dXGhaRn5sCToFGGGDCh">`.
+### Hoe gebruik je components en bundlers?
 
 Wanneer je op een pagina bijvoorbeeld twee componenten hebt, Header en Content, kun je deze apart van elkaar stylen. Je kan dan aparte css bestanden aanmaken voor Header en Content: 
 
@@ -26,7 +24,7 @@ Normaal gesproken zouden allebei de CSS bestanden toegepast worden, de styling v
 
 Om een style te schrijven die toegepast wordt op alle components kun je dit aanroepen met `:global`, bijvoorbeeld zo: `:global body {margin: 0; padding: 0;}`.
 
-### Waarom hebben wij het niet/wel/hoe gebruikt met ons team?
+### Hoe hebben we dit toegepast op ons project?
 Ons team heeft hier geen gebruik van gemaakt, want we hebben veel css hergebruikt tussen verschillende pagina's en features, en onze css file is nooit te uitgebreid is geworden om voor veel problemen te zorgen. 
 
 ### Bronnen:
