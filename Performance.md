@@ -6,6 +6,9 @@ Wat voor dingen kunnen we doen om de performance van de app te verbeteren?
 - Clustering
 - lean() functie van mongoose gebruiken (https://kb.objectrocket.com/mongo-db/how-to-use-mongoose-lean-926)
 
+G-zip compression.
+Dit maakt je response body kleiner waardoor de web app sneller zal zijn. Om dit te gebruiken heb je de compression middleware nodig: `const compression = require('compression')`.
+
 Sources:
 
 - https://expressjs.com/en/advanced/best-practice-performance.html
