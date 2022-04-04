@@ -17,5 +17,6 @@ Error handling in express is een middleware functie. Een middleware functie houd
 
 
 Bronnen:
-[Express error handling. (z.d.). Express. Geraadpleegd op 4 april 2022, van](https://expressjs.com/en/guide/error-handling.html) 
-[Build and Understand Express Middleware through Examples. (2018, 13 september). Okta Developer. Geraadpleegd op 4 april 2022, van ](https://developer.okta.com/blog/2018/09/13/build-and-understand-express-middleware-through-examples#:%7E:text=Middleware%20literally%20means%20anything%20you,or%20path)%20it’s%20attached%20to.)
+Express error handling. (z.d.). Express. Geraadpleegd op 4 april 2022, van https://expressjs.com/en/guide/error-handling.html
+
+Build and Understand Express Middleware through Examples. (2018, 13 september). Okta Developer. Geraadpleegd op 4 april 2022, van https://developer.okta.com/blog/2018/09/13/build-and-understand-express-middleware-through-examples#:%7E:text=Middleware%20literally%20means%20anything%20you,or%20path)%20it’s%20attached%20to.
