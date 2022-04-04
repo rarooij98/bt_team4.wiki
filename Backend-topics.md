@@ -8,7 +8,7 @@
 [**#10** ](https://github.com/rarooij98/bt_team4/wiki/%2310---Unit-Testing) - Implement Unit Testing
 
 ### Sjoerd
-[**#11**]() - Use Mongoose to object model your database
+[**#11**](https://github.com/rarooij98/bt_team4/wiki/%2311-Backend-Topic:-Use-Mongoose-to-object-model-your-database) - Use Mongoose to object model your database
 
 ### Dennis
 [**#12** ](https://github.com/rarooij98/bt_team4/wiki/%2312-User-authentication-with-passport.js) - Implement user authentication with passport.js
