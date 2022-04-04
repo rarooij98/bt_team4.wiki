@@ -2,7 +2,7 @@
 
 Wanneer een project groter wordt, wordt het steeds moeilijker om in één css bestand te werken. Je loopt het risico dat er conflicten ontstaan in de styling. Je moet dan veel classes en id's gaan gebruiken om verschillende delen van de applicatie te benoemen, dit kan al snel overzichtelijk worden, vooral als je samenwerkt in een team. 
 
-Een goede manier om dit op te lossen is het gebruiken van css components. Dit houdt in dat je de applicatie opdeelt in onderdelen (de components) en voor elk onderdeel kun je aparte css schrijven. Wanneer je samenwerkt in een team waarbij elk teamlid een eigen css bestand heeft voor zijn feature, kun je deze bestanden aanroepen en laten combineren. Een bundler, zoals webpack, zorgt uiteindelijk voor het samenvoegen van alle modules tot één css bestand. Er wordt een unieke 'class name' gegenereerd in de DOM voor elke component, waardoor de scope van de css wordt gelimiteerd tot die component. Bijvoorbeeld zo: `<div class="_dXGhaRn5sCToFGGGDCh">`.
+Een goede manier om dit op te lossen is het gebruiken van css components. Dit houdt in dat je de applicatie opdeelt in onderdelen (de components) en voor elk onderdeel kun je aparte css schrijven. Wanneer je samenwerkt in een team waarbij elk teamlid een eigen css bestand heeft voor zijn feature, kun je deze bestanden aanroepen en laten combineren. Een bundler, zoals webpack, zorgt uiteindelijk voor het samenvoegen van alle modules tot één css bestand. Er wordt een unieke 'class name' gegenereerd in de DOM voor elke component, waardoor de scope van de css wordt gelimiteerd tot een component. Bijvoorbeeld zo: `<div class="_dXGhaRn5sCToFGGGDCh">`.
 
 ### Hoe gebruik je components en bundlers?
 
@@ -18,7 +18,7 @@ Deze kun je vervolgens importeren in index.js:
 
 `import {ContentCSS} from './components/Content';`
 
-Normaal gesproken zouden allebei de CSS bestanden toegepast worden, de styling voor de header zou dus ook toegepast worden op de content. Maar wanneer we op een element de geïmporteerde CSS module aanroepen, wordt deze toegepast, bijvoorbeeld zo:
+Normaal gesproken zouden allebei de CSS bestanden toegepast worden, de styling voor de header zou dus ook toegepast worden op de content. Maar wanneer we op een element de geïmporteerde CSS module aanroepen, wordt alleen deze toegepast, bijvoorbeeld zo:
 
 `<div className={HeaderCSS} > <a href="./login"> Login </a> </div>`
 
