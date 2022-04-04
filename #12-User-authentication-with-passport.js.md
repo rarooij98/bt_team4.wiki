@@ -1,8 +1,20 @@
-Test
+Ik was een van de vier die voor de A1 / individuele feature een registreer en login functie had gemaakt. Om nog iets extra's toe te voegen heb ik ervoor gekozen om een Google login te maken en hier de passport.js aan te hangen. 
+
+1. Het eerste wat ik heb gedaan is in de bestaande login een knop gemaakt die verwijst naar de Google login. Deze heb ik met basis styling gemaakt met een link erin. 
+
+1. Daarna ben ik bezig geweest met het maken van de inlog in Google. Door middel van de passport.js site en youtube tutorials ben ik deze gaan maken. 
+
+### Passport
+Passport is authenticatie-middleware voor Node.js. Extreem flexibel en modulair, Passport kan toegevoegd worden aan op Express webapplicaties. Je kan veel strategieën gebruiken voor authenticatie. Dit kan bijvoorbeeld met een gebruikersnaam en wachtwoord, maar ook met social media accounts zoals Facebook, Twitter en meer.
+
+Van alle sites voor documentatie van packages is dit de eerste die ik tegenkom die ik ook echt overzichtelijk is en een duidelijke documentatie heeft. Het is heel erg tot the point met hoe je een strategie moet opzetten en hoe je deze kan gebruiken. Je wordt niet meteen overladen met informatie je waarschijnlijk niet eens gaat gebruiken. Alleen de dingen staan er die je altijd nodig zal hebben. Ik vind het een fijne site, omdat ik nog niet veel ervaring heb en eerst goed de basis wil snappen voordat ik allemaal andere dingen erbij haal. 
+
 
 ## Bronnen
 * [https://www.passportjs.org](https://www.passportjs.org)
 * [https://www.passportjs.org/packages/passport-google-oauth2/](https://www.passportjs.org/packages/passport-google-oauth2/)
+* [https://console.cloud.google.com/apis/credentials](https://console.cloud.google.com/apis/credentials)
+* [https://developers.google.com/identity/protocols/oauth2](https://developers.google.com/identity/protocols/oauth2)
 * [https://www.youtube.com/watch?v=Q0a0594tOrc&list=WL&index=5&t=1079s](https://www.youtube.com/watch?v=Q0a0594tOrc&list=WL&index=5&t=1079s)
 * [https://stackoverflow.com/questions/21129989/internaloautherror-failed-to-obtain-access-token](https://stackoverflow.com/questions/21129989/internaloautherror-failed-to-obtain-access-token)
 * [https://www.youtube.com/watch?v=-RCnNyD0L-s&list=WL&index=1](https://www.youtube.com/watch?v=-RCnNyD0L-s&list=WL&index=1)
