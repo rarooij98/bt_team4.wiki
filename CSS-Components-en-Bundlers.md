@@ -18,4 +18,4 @@ Om een style te schrijven die toegepast wordt op alle components kun je :global 
 Ons team heeft hier geen gebruik van gemaakt, want we hebben veel css hergebruikt tussen verschillende pagina's en features, en onze css file is nooit te uitgebreid is geworden om voor veel problemen te zorgen. 
 
 ### Bronnen:
-- https://blog.logrocket.com/how-to-configure-css-modules-webpack/
+- H. Karakaya (2021, 9 september). How to configure CSS Modules for webpack. *LogRocket*. Geraadpleegd op 25 maart, van [https://blog.logrocket.com/how-to-configure-css-modules-webpack/](https://blog.logrocket.com/how-to-configure-css-modules-webpack/).
