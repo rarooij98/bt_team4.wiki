@@ -5,13 +5,13 @@ Voor mijn topic heb ik research gedaan naar het testen van onze code. Met Unit T
 Er zijn verschillende testing frameworks waarmee je een node.js app kan testen voordat je de deployment doet. Populaire frameworks zijn bijvoorbeeld Jest, Mocha, Jasmine en AVA. Volgens ‘The State of JS’ in 2020 werd Jest toen door 96% van de developers gebruikt, Mocha door 74%, Jasmine door 62% en AVA door 61%.
 
 - Jest is een JavaScript test framework dat is ontwikkeld door Facebook. Het kan tests parallel uitvoeren, net als AVA. Het is hierdoor snel en ook heeft het veel ingebouwde functies. Nadelen zijn dat het meer dependencies nodig heeft tijdens de eerste installatie en dat het meerdere foutmeldingen weergeeft voor dezelfde fout.
-- Mocha maakt gebruik van third-party assertions, mocking en spying tools zoals bijvoorbeeld Chai. Het kan goed uitgebreid worden en ondersteunt veel verschillende libraries. Hierdoor is het erg vrij en flexibel. Dit kan wel wat extra moeite kosten tijdens het configureren.
+- Mocha maakt gebruik van third-party assertions, mocking en spying tools zoals bijvoorbeeld de assertion library Chai. Het kan goed uitgebreid worden en ondersteunt veel verschillende libraries. Hierdoor is het erg vrij en flexibel. Dit kan wel wat extra moeite kosten tijdens het configureren.
 - Jasmine bestaat al sinds 2010 en heeft hierdoor een goede community met veel documentatie, tutorials en libraries, het is daarom makkelijk te implementeren. Wel heeft het een minder uitgebreide assertion library dan bijvoorbeeld Chai en geeft het minder gebruiksvriendelijke error logs.
 - AVA is minimalistisch en snel, het maakt geen gebruik van globals. Het voert tests tegelijkertijd uit, met een afzonderlijk proces voor elk testbestand. Omdat het vrij nieuw is kan het zijn dat er nog open issues zijn met dit framework.
 
 ### Hoe gebruik je een testing framework?
 
-Voor dit project zullen we Mocha gebruiken met de assertion library Chai. Om Mocha te gebruiken moet je een nieuw bestand aanmaken in je database, bijvoorbeeld met de naam ‘test.js’. Hierin moet je verwijzen naar het document dat je wil gaan testen met require: `const login = require('../login')`. 
+Voor dit project zullen we Mocha gebruiken, omdat het flexibel is om te combineren met allerlei assertion libraries en omdat we de documentatie en tutorials daarvoor heel duidelijk vinden. Om Mocha te gebruiken moet je een nieuw bestand aanmaken in je database, bijvoorbeeld met de naam ‘test.js’. Hierin moet je verwijzen naar het document dat je wil gaan testen met require: `const login = require('../login')`. 
 
 Om iets te kunnen testen moet je de voorwaarden voor passing en failing benoemen. Hiervoor heb je assert nodig: `const assert = require('assert');`, assert bepaalt wanneer je code een succes of fail is. Bijvoorbeeld:
 
