@@ -7,7 +7,7 @@ Ten eerste hebben we gebrainstormd en een lijst gemaakt met alle ideeën en func
 
 Toen zijn we allemaal aan het werk gegaan in onze eigen branch. Wanneer we tegen een probleem aanliepen waardoor we niet verder konden werken aan onze functie konden we een Issue aanmaken om hulp te vragen, of een berichtje sturen in onze groeps-chat. Ten slotte hebben we een 1 voor 1 onze branches gemerged met de development branch. Hiermee begonnen we met de basis: eerst het inloggen en registreren, en wanneer dat goed ging de rest van de functies. 
 
-<img src='images/issues.PNG' width:200px;>
+<img src='images/issues.PNG' width='200px'>
 
 ![issues aanmaken](images/issues.PNG) 
 ![merging branches](images/merge.PNG) 
