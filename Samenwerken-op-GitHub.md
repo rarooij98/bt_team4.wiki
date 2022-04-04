@@ -9,4 +9,3 @@ Toen zijn we allemaal aan het werk gegaan in onze eigen branch. Wanneer we tegen
 
 <img src='images/branches.PNG' width='350px'>
 <img src='images/issues.PNG' width='350px'>
-<img src='images/merge.PNG' width='500px'>
