@@ -7,4 +7,3 @@ Als aparte onderwerpen hebben wij bedacht:
 * Het wijzigen van het de inloggegevens - Sanne 
 * Node mailer - Saskia
 * Google login - Dennis
-* Chat room met Socket.io - Mitchel
