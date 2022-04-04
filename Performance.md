@@ -21,5 +21,6 @@ Wanneer iemand een applicatie gebruikt is niet alle informatie meteen nodig. Een
 - https://kb.objectrocket.com/mongo-db/how-to-use-mongoose-lean-926
 - https://mongoosejs.com/docs/tutorials/lean.html
 - https://stackoverflow.com/questions/3915820/gzip-or-not-gzip
-- https://webpack.js.org/guides/lazy-loading/
-- https://docs.nestjs.com/fundamentals/lazy-loading-modules
+
+- Webpack (z.d.). Lazy Loading. Geraadpleegd op 4 april 2022, van [https://webpack.js.org/guides/lazy-loading/](https://webpack.js.org/guides/lazy-loading/).
+- Docs Nest.js (z.d.). Lazy-loading modules. Geraadpleegd op 4 april 2022, van [https://docs.nestjs.com/fundamentals/lazy-loading-modules](https://docs.nestjs.com/fundamentals/lazy-loading-modules).
