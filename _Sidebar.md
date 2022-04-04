@@ -16,5 +16,6 @@
 [#12 User authentication with passport.js](https://github.com/rarooij98/bt_team4/wiki/%2312-User-authentication-with-passport.js)
 ***
 ### Front End
+Research:
 - [Performance](https://github.com/rarooij98/bt_team4/wiki/Performance)
 - [CSS Components en Bundlers](https://github.com/rarooij98/bt_team4/wiki/CSS-Components-en-Bundlers)
