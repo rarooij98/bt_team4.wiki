@@ -17,3 +17,4 @@ Dit maakt je response body kleiner waardoor de web app sneller zal zijn. Om dit 
 - https://blog.appsignal.com/2021/11/24/7-ways-to-improve-nodejs-performance-at-scale.html
 - https://kb.objectrocket.com/mongo-db/how-to-use-mongoose-lean-926
 - https://mongoosejs.com/docs/tutorials/lean.html
+- https://stackoverflow.com/questions/3915820/gzip-or-not-gzip
