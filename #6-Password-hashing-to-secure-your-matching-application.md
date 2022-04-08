@@ -21,13 +21,24 @@ Hieronder doe ik kort onderzoek naar de verschillende packages om te kijken welk
 mijn case het meeste geschikt is. 
 
 #### Optie 1 : Node-Argon2
+Voor mijn onderzoek naar deze hashing methode heb ik gekeken naar hun GitHub page.
+
+Voor het downloaden van Argon2 word gezegd dat je homebrew moet gebruiken. 
+`$ brew install gcc`<br>
+`$ npm install -g node-gyp`<br>
+`$ CXX=g++-6 npm install argon2`
 
 
 #### Optie 2 : Bcrypt 
-Bcrypt is in mijn ogen de bekendste package als het gaat om het hashen van wachtwoorden. <br>
-Voor het hashen van wachtwoorden in de database in MongoDB kan je het NPM pakketje bcryptjs gebruiken.
-We kijken naar het hashen van wachtwoordgegevens met bcryptjs voordat we deze opslaan in MongoDB met Mongoose en Node.js.
+> Bcrypt is in mijn ogen de bekendste package als het gaat om het hashen van wachtwoorden en is de oudste. <br>
+> Als je zoekt op hoe je hashen moet doen is Bcrypt het pakketje wat ze gebruiken in de voorbeelden. <br>
+> Voor het hashen van wachtwoorden in de database in MongoDB kan je het NPM pakketje bcryptjs gebruiken.<br>
+> We kijken naar het hashen van wachtwoordgegevens met bcryptjs voordat we deze opslaan in MongoDB met Mongoose en Node.js.<br>
+> Als ik kijk naar de documentatie is dit degene die ik het beste begrijp. En bovendien is dit de gene waar ik zonodig <br>
+> ook het meeste over kan vinden in voorbeelden en filmpjes etc. voor als ik ergens op vastloop.
+> 
 
+##### Het installeren 
 `npm install bcrypt`
 
 Wel moest ik goed uitzoeken hoe het decrypten van de wachtwoorden werkte. 
