@@ -20,27 +20,75 @@ Verscheidene bestaande NPM Packages kunnen helpen bij het hashen in jou applicat
 Hieronder doe ik kort onderzoek naar de verschillende packages om te kijken welke voor <br>
 mijn case het meeste geschikt is. 
 
-#### Optie 1 : Node-Argon2
-Voor mijn onderzoek naar deze hashing methode heb ik gekeken naar hun GitHub page.
+#### Optie 1 : Node-Argon2<br>
+> Voor mijn onderzoek naar deze hashing methode heb ik gekeken naar hun GitHub page.<br>
+> Node-Argon2 word wel hoog aangeschreven maar de wekelijkse downloads valt tegen <br>
+> en staat nu op 73.939 downloads per week. Dat is het laagste van deze selectie van 3.<br>
+> Toch is dit pakketje recent nog geüpdatet, vorige maand om precies te zijn.<br>
+> Maar de downloads schrikken mij wel een beetje af.<br>
 
-Voor het downloaden van Argon2 word gezegd dat je homebrew moet gebruiken. 
+Voor het downloaden van Argon2 word gezegd dat je homebrew moet gebruiken. <br>
+Dat zou er dan zo uit moeten zien <br>
+
 `$ brew install gcc`<br>
+
 `$ npm install -g node-gyp`<br>
+
 `$ CXX=g++-6 npm install argon2`
 
+[Bron 1 - Node-Argon2](https://github.com/ranisalt/node-argon2)
+[Bron 2 - Npm Argon2](https://www.npmjs.com/package/argon2)
 
 #### Optie 2 : Bcrypt 
 > Bcrypt is in mijn ogen de bekendste package als het gaat om het hashen van wachtwoorden en is de oudste. <br>
+> De wekelijkse download van Bcrypt is de twee na hoogste van de 3 en staat op 909.653 downloads.
+> Dit pakketje is redelijk recent nog geüpdatet, 1 jaar geleden om precies te zijn.
+
 > Als je zoekt op hoe je hashen moet doen is Bcrypt het pakketje wat ze gebruiken in de voorbeelden. <br>
 > Voor het hashen van wachtwoorden in de database in MongoDB kan je het NPM pakketje bcryptjs gebruiken.<br>
 > We kijken naar het hashen van wachtwoordgegevens met bcryptjs voordat we deze opslaan in MongoDB met Mongoose en Node.js.<br>
 > Als ik kijk naar de documentatie is dit degene die ik het beste begrijp. En bovendien is dit de gene waar ik zonodig <br>
-> ook het meeste over kan vinden in voorbeelden en filmpjes etc. voor als ik ergens op vastloop.
-> 
+> ook het meeste over kan vinden in voorbeelden en filmpjes etc. voor als ik ergens op vastloop.<br>
+> Wel moest ik goed uitzoeken hoe het decrypten van de wachtwoorden werkte, dat was wel even moeilijk.<br>
 
-##### Het installeren 
+##### Het installeren <br>
+
 `npm install bcrypt`
 
-Wel moest ik goed uitzoeken hoe het decrypten van de wachtwoorden werkte. 
+Door het vervolgens in je bestand te require'en kan je het gaan gebruiken in de code.<br>
+Dit doe je zo!<br>
 
-#### Optie 3 : Hasha
+`const bcrypt = require('bcrypt');`<br>
+
+Later in de code kan je het op deze manier toepassen.<br>
+<img width="572" alt="Schermafbeelding 2022-04-11 om 03 49 48" src="https://user-images.githubusercontent.com/55765650/162651825-f16afe31-02b5-4e69-8bc1-dc6dacae1984.png"><br>
+
+Zoals ik eerder vermeldde was het decreten van het password om weer in te loggen even zoeken.<br>
+Want dat stond eigenlijk niet in de documentatie van Bcrypt en moest je apart uitzoeken.<br>
+
+[Bron 3 - Bcrypt](https://github.com/kelektiv/node.bcrypt.js/)<br>
+
+#### Optie 3 : Hasha<br>
+> De wekelijkse download van Hasha is de hoogste van de 3 en staat nu op 3.675.595 downloads.<br>
+> Toch is deze niet zo recent geüpdatet, 2 jaar geleden om precies te zijn.<br>
+> Hasha word omschreven als een hele simpele manier van Password Hashing en de download ervan<br>
+> is zeker niet ingewikkeld.<br>
+
+`$ npm install hasha`
+
+Ook hier geld dat je hem moet require'en in je bestand, dit doe je zoals hieronder. <br>
+
+`const hasha = require('hasha');`
+
+Enkel vanaf hier vond ik de code zelf een beetje ingewikkeld worden. Ik begreep deze gewoon <br>
+niet net zo goed als Bcrypt en kon hier minder over vinden. 
+
+[Bron 3 - Hasha](https://github.com/sindresorhus/hasha)
+
+***
+
+## Mijn keuze
+Mijn keuze is gevallen op Bcrypt.<br>
+Dit omdat ik deze het meest logisch vond werken en ik deze het snelste snapte.<br>
+Alleen het decrypten was even moeilijk maar ook daar ben ik uiteindelijk uit gekomen.<br>
+
