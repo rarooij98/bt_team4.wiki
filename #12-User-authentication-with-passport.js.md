@@ -28,3 +28,4 @@ Vrijdag op school kreeg ik deze error en heb ik gekeken hoe ik dit moest oplosse
 * [https://www.youtube.com/watch?v=Q0a0594tOrc&list=WL&index=5&t=1079s](https://www.youtube.com/watch?v=Q0a0594tOrc&list=WL&index=5&t=1079s)
 * [https://stackoverflow.com/questions/21129989/internaloautherror-failed-to-obtain-access-token](https://stackoverflow.com/questions/21129989/internaloautherror-failed-to-obtain-access-token)
 * [https://www.youtube.com/watch?v=-RCnNyD0L-s&list=WL&index=1](https://www.youtube.com/watch?v=-RCnNyD0L-s&list=WL&index=1)
+* [https://www.youtube.com/watch?v=o9e3ex-axzA&t=296s](https://www.youtube.com/watch?v=o9e3ex-axzA&t=296s)
