@@ -1,3 +1,7 @@
+Ik was een van de vier die voor de A1 / individuele feature een registreer en login functie had gemaakt. Om nog iets extra's toe te voegen heb ik ervoor gekozen om een Google login te maken en hier de passport.js aan te hangen. 
+
+Iets als passport heb je eigenlijk bij alle webapplicaties wel nodig. Stel ik pak mijn inlog en registreer functie van de A1. Als ik op de inlogpagina zit hoef ik niet persee in te loggen om op de volgende pagina te komen. Je kan in de navigatie bar navigeren naar een andere pagina en dan kan je de login ontwijken! Dit wil je natuurlijk niet en daarom is er zoiets als passport wat de pagina's in feiten beschermd. Als je passport gebruikt bijvoorbeeld bij het inloggen in je account, en je zit in de url /account dan kan je er hoe dan ook niet in komen. Alleen als je inlogt. 
+
 ### Google OAuth 2.0
 Met deze strategie kan je authenticatie met Google toevoegen in je applicatie. Je kan de Google authenticatie aansluiten op Passport. De strategie van Google OAuth 2.0 verifieert gebruikers met een Google-account en OAuth 2.0-tokens. De strategie gebruikt een callback, die oproepen doet voor de gebruiker. En er zijn opties voor het specificeren van een client-ID, clientgeheim en callback-URL.
 
@@ -40,8 +44,6 @@ Passport is authenticatie-middleware voor Node.js. Extreem flexibel en modulair,
 Van alle sites voor documentatie van packages is dit de eerste die ik tegenkom die ik ook echt overzichtelijk is en een duidelijke documentatie heeft. Het is heel erg tot the point met hoe je een strategie moet opzetten en hoe je deze kan gebruiken. Je wordt niet meteen overladen met informatie je waarschijnlijk niet eens gaat gebruiken. Alleen de dingen staan er die je altijd nodig zal hebben. Ik vind het een fijne site, omdat ik nog niet veel ervaring heb en eerst goed de basis wil snappen voordat ik allemaal andere dingen erbij haal. 
 
 ## Stappen
-
-Ik was een van de vier die voor de A1 / individuele feature een registreer en login functie had gemaakt. Om nog iets extra's toe te voegen heb ik ervoor gekozen om een Google login te maken en hier de passport.js aan te hangen. 
 
 1. Het eerste wat ik heb gedaan is in de bestaande login een knop gemaakt die verwijst naar de Google login. Deze heb ik met basis styling gemaakt met een link erin. 
 
