@@ -5,6 +5,23 @@ Ik was een van de vier die voor de A1 / individuele feature een registreer en lo
 ### Google OAuth 2.0
 Met deze strategie kan je authenticatie met Google toevoegen in je applicatie. Je kan de Google authenticatie aansluiten op Passport. De strategie van Google OAuth 2.0 verifieert gebruikers met een Google-account en OAuth 2.0-tokens. De strategie gebruikt een callback, die oproepen doet voor de gebruiker. En er zijn opties voor het specificeren van een client-ID, clientgeheim en callback-URL.
 
+```
+var passport = require('passport');
+var GoogleStrategy = require( 'passport-google-oauth2' ).Strategy;
+require('dotenv').config()
+
+passport.use(new GoogleStrategy({
+    clientID: process.env.GOOGLE_CLIENT_ID,
+    clientSecret: process.env.GOOGLE_CLIENT_SECRET,
+    callbackURL: "http://localhost:8000/google/callback",
+    passReqToCallback: true
+  },
+  function(request, accessToken, refreshToken, profile, done) {
+    return done(null, profile);
+  }
+));
+```
+
 ### Passport
 Passport is authenticatie-middleware voor Node.js. Extreem flexibel en modulair, Passport kan toegevoegd worden aan op Express webapplicaties. Je kan veel strategieën gebruiken voor authenticatie. Dit kan bijvoorbeeld met een gebruikersnaam en wachtwoord, maar ook met social media accounts zoals Facebook, Twitter en meer.
 
