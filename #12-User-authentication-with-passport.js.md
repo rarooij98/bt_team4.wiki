@@ -43,6 +43,8 @@ Passport is authenticatie-middleware voor Node.js. Extreem flexibel en modulair,
 
 Van alle sites voor documentatie van packages is dit de eerste die ik tegenkom die ik ook echt overzichtelijk is en een duidelijke documentatie heeft. Het is heel erg tot the point met hoe je een strategie moet opzetten en hoe je deze kan gebruiken. Je wordt niet meteen overladen met informatie je waarschijnlijk niet eens gaat gebruiken. Alleen de dingen staan er die je altijd nodig zal hebben. Ik vind het een fijne site, omdat ik nog niet veel ervaring heb en eerst goed de basis wil snappen voordat ik allemaal andere dingen erbij haal. 
 
+
+
 ## Stappen
 
 1. Het eerste wat ik heb gedaan is in de bestaande login een knop gemaakt die verwijst naar de Google login. Deze heb ik met basis styling gemaakt met een link erin. 
