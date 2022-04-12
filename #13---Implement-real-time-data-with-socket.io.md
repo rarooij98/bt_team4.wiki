@@ -13,10 +13,20 @@ Hierna moet socketio nog required worden in de server.js. Hier kun je ook gelijk
 
 <img width="510" alt="Screenshot 2022-04-12 at 4 10 35 AM" src="https://user-images.githubusercontent.com/90356313/162865228-78824984-bea0-4b75-9a5e-45dcd405dec2.png">
 
-Door middel van emits kun je berichten laten weergeven. Hier word naar geluisterd 
+Door middel van emits kun je berichten laten weergeven. Hier word naar geluisterd door de listeners. Die worden als volgt gebruikt. 
+```
+// emit opzetten
+socket.emit(event, message)
+
+// listener
+socket.on(event, (message) => {
+	function
+});
+```
 <img width="490" alt="Screenshot 2022-04-12 at 4 10 46 AM" src="https://user-images.githubusercontent.com/90356313/162865315-9ee3852e-39a0-4785-a189-8870074488a8.png">
 
-Door middel van een form waar gebruik van maak kan de gebruiker via een input veld content typen en versturen
+Door middel van een form waar gebruik van maak kan de gebruiker via een input veld content typen en versturen.
+preventDefault() zorgt ervoor dat de form niet submit wordt en een andere pagina laadt. 
 
 <img width="342" alt="Screenshot 2022-04-12 at 4 07 32 AM" src="https://user-images.githubusercontent.com/90356313/162865270-859b45e1-42a8-4102-b59a-f0d1d1d48b6f.png">
 
