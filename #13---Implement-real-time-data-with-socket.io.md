@@ -19,7 +19,6 @@ Door middel van emits kun je berichten laten weergeven. Hier word naar geluister
 Door middel van een form waar gebruik van maak kan de gebruiker via een input veld content typen en versturen
 
 <img width="342" alt="Screenshot 2022-04-12 at 4 07 32 AM" src="https://user-images.githubusercontent.com/90356313/162865270-859b45e1-42a8-4102-b59a-f0d1d1d48b6f.png">
-<img width="342" alt="Screenshot 2022-04-12 at 4 07 32 AM" src="https://user-images.githubusercontent.com/90356313/162865346-3a9ab6c3-3172-4d64-9db8-2412529f4ed3.png">
 
 Deze wordt dan teruggestuurd, zodat een andere gebruiker het kan zien.
 <img width="433" alt="Screenshot 2022-04-12 at 4 07 37 AM" src="https://user-images.githubusercontent.com/90356313/162865376-a436e6a7-92f6-4050-9d48-6b21304e1a53.png">
