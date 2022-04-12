@@ -14,6 +14,7 @@
 [#6 Password hashing to secure](https://github.com/rarooij98/bt_team4/wiki/%236-Password-hashing-to-secure-your-matching-application)<br>
 [#10 Unit Testing](https://github.com/rarooij98/bt_team4/wiki/%2310---Unit-Testing)<br>
 [#12 User authentication with passport.js](https://github.com/rarooij98/bt_team4/wiki/%2312-User-authentication-with-passport.js)
+[#13 Implement real time data with socket.io](https://github.com/rarooij98/bt_team4/wiki/%2313---Implement-real-time-data-with-socket.io)
 ***
 ### Front End
 Research:
